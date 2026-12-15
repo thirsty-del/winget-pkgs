@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: AvaneeshInamdar.StreamTube
 PackageVersion: 1.0.7
@@ -23,4 +23,4 @@ Installers:
     Publisher: Avaneesh Inamdar
     ProductCode: '{6F1D7C1E-5B7A-4C1D-9A55-2E7A0C3B9F41}_is1'
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
