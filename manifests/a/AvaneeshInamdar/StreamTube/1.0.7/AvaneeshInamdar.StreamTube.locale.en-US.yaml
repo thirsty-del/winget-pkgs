@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: AvaneeshInamdar.StreamTube
+PackageVersion: 1.0.7
+PackageLocale: en-US
+Publisher: Avaneesh Inamdar
+PublisherUrl: https://github.com/Avaneesh-Inamdar
+PublisherSupportUrl: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/issues
+Author: Avaneesh Inamdar
+PackageName: Stream Tube
+PackageUrl: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop
+License: MIT
+LicenseUrl: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/blob/main/LICENSE
+ShortDescription: A native YouTube desktop client with SponsorBlock, DeArrow and Return YouTube Dislike built in.
+Description: |-
+  Stream Tube is a native YouTube client written in Rust with GPUI.
+  No browser, no ads, no tracking. It has SponsorBlock, DeArrow and Return YouTube Dislike built in,
+  local subscriptions, and plays video through libmpv.
+Moniker: streamtube
+Tags:
+- dearrow
+- mpv
+- rust
+- sponsorblock
+- video
+- youtube
+- youtube-client
+ReleaseNotesUrl: https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/tag/v1.0.7
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
